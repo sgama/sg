@@ -1,20 +1,47 @@
-
-# Created by https://www.gitignore.io/api/hugo
-# Edit at https://www.gitignore.io/?templates=hugo
-
-### Hugo ###
-# Generated files by hugo
+# Hugo
 /public/
-/resources/_gen/
-
-# Executable may be added to repository
-hugo.exe
-hugo.darwin
-hugo.linux
-
-# End of https://www.gitignore.io/api/hugo
-
-.env
-.vscode
-public
+/resources/
 .hugo_build.lock
+
+# Node / JS
+node_modules/
+.npm
+coverage/
+.nyc_output/
+
+# OS / System
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+docker-compose.override.yml
+
+# Lighthouse / CI
+results/
+.lighthouseci/
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+reports/
+
+# Logs
+*.log
+
+# Wrangler local state
+.wrangler/
+
+# OpenCode local state
+.opencode
+
+# deepwork state (gitignored; searchable via .ignore)
+.slim/deepwork/
+
+.tavily/

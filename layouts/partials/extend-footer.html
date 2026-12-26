@@ -1,0 +1,6 @@
+{{/* Extended footer partial — loads the site scripts and the AI chat widget. */}}
+{{/* Documentation: https://blowfish.page/docs/partials/#extend-footer */}}
+{{ partial "chat/widget.html" . }}
+{{ $site_js := resources.Get "js/site.js" | js.Build (dict "targetPath" "js/site.js") | resources.Minify | resources.Fingerprint }}
+<script defer src="{{ $site_js.RelPermalink }}" integrity="{{ $site_js.Data.Integrity }}"
+    crossorigin="anonymous"></script>

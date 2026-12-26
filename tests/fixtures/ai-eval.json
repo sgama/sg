@@ -1,0 +1,2655 @@
+{
+    "version": 1,
+    "cases": [
+        {
+            "id": "positioning-senior-software-engineer",
+            "query": "How would you describe Samson's professional profile to a hiring manager?",
+            "expectedSources": [
+                "content/about/_index.md",
+                "content/resume/_index.md",
+                "content/_context/profile.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "backend",
+                    "software engineer"
+                ],
+                [
+                    "distributed systems"
+                ],
+                [
+                    "go"
+                ],
+                [
+                    "python"
+                ],
+                [
+                    "kubernetes"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "software engineer"
+                ],
+                [
+                    "backend",
+                    "distributed systems"
+                ],
+                [
+                    "go"
+                ],
+                [
+                    "python"
+                ]
+            ],
+            "forbiddenTerms": [
+                "primarily a help desk",
+                "entry-level developer",
+                "20 years of experience"
+            ]
+        },
+        {
+            "id": "career-progression-chronology",
+            "query": "Walk me through Samson's career progression from his early software roles to his most recent position.",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/profile.md",
+                "content/_context/experience-bitcomplete.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "absolute"
+                ],
+                [
+                    "mastercard"
+                ],
+                [
+                    "demonware"
+                ],
+                [
+                    "bitcomplete"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "absolute"
+                ],
+                [
+                    "mastercard"
+                ],
+                [
+                    "demonware"
+                ],
+                [
+                    "bitcomplete"
+                ]
+            ],
+            "forbiddenTerms": [
+                "bitcomplete before demonware",
+                "currently employed at bitcomplete"
+            ]
+        },
+        {
+            "id": "recent-role-official-title",
+            "query": "What was Samson's official job title at Bitcomplete?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-bitcomplete.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "senior software developer i"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "senior software developer i"
+                ]
+            ],
+            "forbiddenTerms": [
+                "senior site reliability engineer",
+                "senior software engineer"
+            ]
+        },
+        {
+            "id": "demonware-official-title",
+            "query": "What was Samson's title at Demonware?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "senior software engineer"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "senior software engineer"
+                ]
+            ],
+            "forbiddenTerms": [
+                "senior service reliability engineer"
+            ]
+        },
+        {
+            "id": "employment-dates-recent",
+            "query": "When did Samson work at Bitcomplete and when did that role end?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-bitcomplete.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "mar 2026"
+                ],
+                [
+                    "jun 2026"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "march 2026",
+                    "mar 2026"
+                ],
+                [
+                    "june 2026",
+                    "jun 2026"
+                ]
+            ],
+            "forbiddenTerms": [
+                "present",
+                "currently"
+            ]
+        },
+        {
+            "id": "demonware-tenure",
+            "query": "How long did Samson work at Demonware, and what were the dates?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "aug 2020"
+                ],
+                [
+                    "jan 2026"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "august 2020",
+                    "aug 2020"
+                ],
+                [
+                    "january 2026",
+                    "jan 2026"
+                ],
+                [
+                    "five years",
+                    "5 years"
+                ]
+            ],
+            "forbiddenTerms": [
+                "june 2025",
+                "june 2022"
+            ]
+        },
+        {
+            "id": "recent-experience-not-internship",
+            "query": "What is Samson's most recent professional engineering experience?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-bitcomplete.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "bitcomplete"
+                ],
+                [
+                    "gpu"
+                ],
+                [
+                    "kubernetes"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "bitcomplete"
+                ],
+                [
+                    "gpu",
+                    "kubernetes"
+                ]
+            ],
+            "forbiddenTerms": [
+                "most recent internship",
+                "prizm media"
+            ]
+        },
+        {
+            "id": "load-platform-ownership",
+            "query": "What substantial engineering platform did Samson build at Demonware, and what was his role?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "built",
+                    "architected"
+                ],
+                [
+                    "load-testing",
+                    "load testing"
+                ],
+                [
+                    "go"
+                ],
+                [
+                    "kubernetes"
+                ],
+                [
+                    "redis"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "built",
+                    "architected"
+                ],
+                [
+                    "load-testing",
+                    "load testing"
+                ],
+                [
+                    "go"
+                ],
+                [
+                    "kubernetes"
+                ],
+                [
+                    "redis"
+                ]
+            ],
+            "forbiddenTerms": [
+                "only operated an existing vendor product"
+            ]
+        },
+        {
+            "id": "load-platform-throughput",
+            "query": "What peak request rate could Samson's Demonware load-testing platform generate?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "10 million"
+                ],
+                [
+                    "requests per minute"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "10 million",
+                    "10m"
+                ],
+                [
+                    "requests per minute",
+                    "rpm"
+                ]
+            ],
+            "forbiddenTerms": [
+                "10 million requests per second",
+                "100 million requests per minute"
+            ]
+        },
+        {
+            "id": "load-platform-adoption",
+            "query": "How broadly was the Demonware load-testing platform adopted?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "10+"
+                ],
+                [
+                    "teams"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "10+",
+                    "more than 10",
+                    "over 10"
+                ],
+                [
+                    "teams"
+                ]
+            ],
+            "forbiddenTerms": [
+                "one team only",
+                "all teams globally"
+            ]
+        },
+        {
+            "id": "load-platform-sustained",
+            "query": "How long could the load-testing platform sustain a load test?",
+            "expectedSources": [
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "72 hours"
+                ],
+                [
+                    "sustained"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "72 hours",
+                    "three days"
+                ]
+            ],
+            "forbiddenTerms": [
+                "48 days",
+                "one week"
+            ]
+        },
+        {
+            "id": "load-platform-rate-limiting",
+            "query": "How did the distributed load-testing platform coordinate rate limiting across generators?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "redis"
+                ],
+                [
+                    "token bucket",
+                    "token-bucket"
+                ],
+                [
+                    "distributed"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "redis"
+                ],
+                [
+                    "token bucket",
+                    "token-bucket"
+                ],
+                [
+                    "distributed"
+                ]
+            ],
+            "forbiddenTerms": [
+                "each generator independently maintained the only global counter"
+            ]
+        },
+        {
+            "id": "load-platform-fault-injection",
+            "query": "What kinds of failures could Samson's load-testing platform inject?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "latency"
+                ],
+                [
+                    "traffic spikes"
+                ],
+                [
+                    "http errors"
+                ],
+                [
+                    "tls failures"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "latency"
+                ],
+                [
+                    "traffic spikes",
+                    "spikes"
+                ],
+                [
+                    "http errors",
+                    "http"
+                ],
+                [
+                    "tls failures",
+                    "tls"
+                ]
+            ],
+            "forbiddenTerms": [
+                "physical disk destruction"
+            ]
+        },
+        {
+            "id": "load-platform-engineering-value",
+            "query": "What engineering problems did the load-testing platform help teams investigate?",
+            "expectedSources": [
+                "content/_context/experience-demonware.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "rate-limit"
+                ],
+                [
+                    "cascading"
+                ],
+                [
+                    "resilience"
+                ],
+                [
+                    "fault injection"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "rate limit",
+                    "rate-limit"
+                ],
+                [
+                    "cascading"
+                ],
+                [
+                    "resilience",
+                    "failure"
+                ]
+            ],
+            "forbiddenTerms": [
+                "it only measured frontend rendering"
+            ]
+        },
+        {
+            "id": "call-of-duty-scale",
+            "query": "What scale and product context did Samson's Demonware work support?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "call of duty"
+                ],
+                [
+                    "millions"
+                ],
+                [
+                    "concurrent players"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "call of duty"
+                ],
+                [
+                    "millions"
+                ],
+                [
+                    "concurrent players"
+                ]
+            ],
+            "forbiddenTerms": [
+                "Samson personally served every player",
+                "backend services deployed in every country"
+            ]
+        },
+        {
+            "id": "demonware-service-contributions",
+            "query": "Besides the load-testing platform, what backend development did Samson do at Demonware?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "python"
+                ],
+                [
+                    "microservices",
+                    "backend services"
+                ],
+                [
+                    "commerce"
+                ],
+                [
+                    "entitlement"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "python"
+                ],
+                [
+                    "commerce"
+                ],
+                [
+                    "entitlement"
+                ]
+            ],
+            "forbiddenTerms": [
+                "he only worked on Kubernetes"
+            ]
+        },
+        {
+            "id": "commerce-platform-integrations",
+            "query": "Which commerce platforms did Samson integrate with internal entitlement services at Demonware?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "apple"
+                ],
+                [
+                    "google"
+                ],
+                [
+                    "xbox"
+                ],
+                [
+                    "playstation"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "apple"
+                ],
+                [
+                    "google"
+                ],
+                [
+                    "xbox"
+                ],
+                [
+                    "playstation"
+                ]
+            ],
+            "forbiddenTerms": [
+                "steam",
+                "nintendo"
+            ]
+        },
+        {
+            "id": "commerce-event-reconciliation",
+            "query": "What types of events and workflows were involved in Samson's commerce and entitlement work?",
+            "expectedSources": [
+                "content/_context/experience-demonware.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "purchases"
+                ],
+                [
+                    "logins"
+                ],
+                [
+                    "asynchronous"
+                ],
+                [
+                    "reconciliation"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "purchase"
+                ],
+                [
+                    "login"
+                ],
+                [
+                    "asynchronous"
+                ],
+                [
+                    "reconciliation"
+                ]
+            ],
+            "forbiddenTerms": [
+                "synchronous payment authorization only"
+            ]
+        },
+        {
+            "id": "vitess-migration-scale",
+            "query": "What database scalability initiative did Samson contribute to at Demonware, and what was the database scale?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "vitess"
+                ],
+                [
+                    "mysql"
+                ],
+                [
+                    "1 tb",
+                    "1tb"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "vitess"
+                ],
+                [
+                    "mysql"
+                ],
+                [
+                    "1 tb",
+                    "1tb",
+                    "terabyte"
+                ]
+            ],
+            "forbiddenTerms": [
+                "1 pb",
+                "postgresql migration"
+            ]
+        },
+        {
+            "id": "vitess-technical-contribution",
+            "query": "What technical work did Samson do to support the MySQL-to-Vitess migration?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "rfc"
+                ],
+                [
+                    "schema compatibility",
+                    "schema"
+                ],
+                [
+                    "query compatibility",
+                    "query"
+                ],
+                [
+                    "migration"
+                ],
+                [
+                    "rollback"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "rfc",
+                    "technical proposal"
+                ],
+                [
+                    "schema"
+                ],
+                [
+                    "query"
+                ],
+                [
+                    "migration"
+                ],
+                [
+                    "rollback"
+                ]
+            ],
+            "forbiddenTerms": [
+                "single-handedly migrated every database"
+            ]
+        },
+        {
+            "id": "demonware-game-launches",
+            "query": "What deployment and provisioning work did Samson do to support game launches?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "helm"
+                ],
+                [
+                    "kubernetes"
+                ],
+                [
+                    "automation",
+                    "provisioning"
+                ],
+                [
+                    "seven",
+                    "7"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "helm"
+                ],
+                [
+                    "kubernetes"
+                ],
+                [
+                    "automation",
+                    "provisioning"
+                ],
+                [
+                    "seven",
+                    "7"
+                ]
+            ],
+            "forbiddenTerms": [
+                "70 game launches"
+            ]
+        },
+        {
+            "id": "demonware-conf-d",
+            "query": "What was the conf.d standardization work at Demonware, and why did it matter?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "conf.d"
+                ],
+                [
+                    "configuration"
+                ],
+                [
+                    "adoption",
+                    "teams"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "conf.d"
+                ],
+                [
+                    "configuration"
+                ],
+                [
+                    "standard",
+                    "consisten",
+                    "maintain"
+                ]
+            ],
+            "forbiddenTerms": [
+                "a Linux package installation"
+            ]
+        },
+        {
+            "id": "demonware-senior-influence",
+            "query": "What evidence demonstrates Samson's senior-level technical influence at Demonware?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-demonware.md",
+                "content/_context/leadership.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "architecture reviews"
+                ],
+                [
+                    "rfc",
+                    "technical proposals"
+                ],
+                [
+                    "code review"
+                ],
+                [
+                    "mentored"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "architecture"
+                ],
+                [
+                    "rfc",
+                    "technical proposal"
+                ],
+                [
+                    "code review"
+                ],
+                [
+                    "mentor"
+                ]
+            ],
+            "forbiddenTerms": [
+                "managed 20 direct reports"
+            ]
+        },
+        {
+            "id": "bitcomplete-gitops-architecture",
+            "query": "What GitOps architecture did Samson implement at Bitcomplete?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-bitcomplete.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "20"
+                ],
+                [
+                    "bare-metal"
+                ],
+                [
+                    "management cluster"
+                ],
+                [
+                    "argocd"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "20"
+                ],
+                [
+                    "bare-metal"
+                ],
+                [
+                    "management cluster"
+                ],
+                [
+                    "argocd"
+                ]
+            ],
+            "forbiddenTerms": [
+                "moved all clusters to eks"
+            ]
+        },
+        {
+            "id": "bitcomplete-controller-reduction",
+            "query": "What operational simplification resulted from Bitcomplete's centralized GitOps management?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-bitcomplete.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "redundant controllers"
+                ],
+                [
+                    "20"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "20"
+                ],
+                [
+                    "controller"
+                ]
+            ],
+            "forbiddenTerms": [
+                "reduced 200 controllers"
+            ]
+        },
+        {
+            "id": "bitcomplete-onboarding",
+            "query": "How did Samson improve customer onboarding at Bitcomplete?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-bitcomplete.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "15 minutes"
+                ],
+                [
+                    "customer repositories"
+                ],
+                [
+                    "monorepo"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "15 minutes"
+                ],
+                [
+                    "repository"
+                ],
+                [
+                    "monorepo"
+                ]
+            ],
+            "forbiddenTerms": [
+                "30 minutes",
+                "one week"
+            ]
+        },
+        {
+            "id": "bitcomplete-gpu-platforms",
+            "query": "Which NVIDIA GPU generations and infrastructure technologies did Samson work with at Bitcomplete?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-bitcomplete.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "hopper"
+                ],
+                [
+                    "blackwell"
+                ],
+                [
+                    "nvlink"
+                ],
+                [
+                    "infiniband"
+                ],
+                [
+                    "slurm"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "hopper"
+                ],
+                [
+                    "blackwell"
+                ],
+                [
+                    "nvlink"
+                ],
+                [
+                    "infiniband"
+                ],
+                [
+                    "slurm"
+                ]
+            ],
+            "forbiddenTerms": [
+                "amd instinct"
+            ]
+        },
+        {
+            "id": "mastercard-domain",
+            "query": "What product and problem domain did Samson work on at Mastercard NuData Security?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-mastercard.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "behavioral biometrics"
+                ],
+                [
+                    "fraud detection"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "behavioral biometrics"
+                ],
+                [
+                    "fraud detection"
+                ]
+            ],
+            "forbiddenTerms": [
+                "credit card issuing platform"
+            ]
+        },
+        {
+            "id": "mastercard-traffic-mirroring",
+            "query": "How did Samson use AWS VPC Traffic Mirroring at Mastercard, and what problem did it solve?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-mastercard.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "vpc traffic mirroring"
+                ],
+                [
+                    "cloudformation"
+                ],
+                [
+                    "mirrored responses"
+                ],
+                [
+                    "production"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "traffic mirroring"
+                ],
+                [
+                    "cloudformation"
+                ],
+                [
+                    "discard",
+                    "drop"
+                ],
+                [
+                    "production",
+                    "reproduce"
+                ]
+            ],
+            "forbiddenTerms": [
+                "modified live customer responses",
+                "redacted all customer data"
+            ]
+        },
+        {
+            "id": "mastercard-regional-infrastructure",
+            "query": "What was the scale of the AWS infrastructure Samson supported at Mastercard?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-mastercard.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "20"
+                ],
+                [
+                    "services"
+                ],
+                [
+                    "8 aws regions"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "20"
+                ],
+                [
+                    "services"
+                ],
+                [
+                    "8"
+                ],
+                [
+                    "regions"
+                ]
+            ],
+            "forbiddenTerms": [
+                "20 regions",
+                "800 services"
+            ]
+        },
+        {
+            "id": "mastercard-background-jobs",
+            "query": "What backend processing improvements did Samson make at Mastercard?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-mastercard.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "background jobs"
+                ],
+                [
+                    "logging"
+                ],
+                [
+                    "error handling"
+                ],
+                [
+                    "notifications"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "background"
+                ],
+                [
+                    "logging"
+                ],
+                [
+                    "error handling"
+                ],
+                [
+                    "notification"
+                ]
+            ],
+            "forbiddenTerms": [
+                "rewrote the entire payment processing system"
+            ]
+        },
+        {
+            "id": "mastercard-security-sessions",
+            "query": "How did Samson contribute to security culture at NuData?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-mastercard.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "bi-weekly",
+                    "biweekly"
+                ],
+                [
+                    "offensive security"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "bi-weekly",
+                    "biweekly",
+                    "regular"
+                ],
+                [
+                    "offensive security"
+                ]
+            ],
+            "forbiddenTerms": [
+                "managed the corporate security department"
+            ]
+        },
+        {
+            "id": "absolute-go-rewrite",
+            "query": "What did Samson change when re-engineering the telemetry service at Absolute Software?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-absolute.md",
+                "content/portfolio/2017-06-05-absolute/index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "python"
+                ],
+                [
+                    "go"
+                ],
+                [
+                    "goroutines"
+                ],
+                [
+                    "channels"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "python"
+                ],
+                [
+                    "go"
+                ],
+                [
+                    "goroutine"
+                ],
+                [
+                    "channel"
+                ]
+            ],
+            "forbiddenTerms": [
+                "rewrote it in rust"
+            ]
+        },
+        {
+            "id": "absolute-performance-results",
+            "query": "What throughput and resource improvements did Samson achieve by rewriting the Absolute telemetry service?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-absolute.md",
+                "content/portfolio/2017-06-05-absolute/index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "10x",
+                    "10"
+                ],
+                [
+                    "50%"
+                ],
+                [
+                    "throughput"
+                ],
+                [
+                    "cpu"
+                ],
+                [
+                    "memory"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "10x",
+                    "10 times",
+                    "10-fold"
+                ],
+                [
+                    "50%"
+                ],
+                [
+                    "throughput"
+                ],
+                [
+                    "cpu"
+                ],
+                [
+                    "memory"
+                ]
+            ],
+            "forbiddenTerms": [
+                "20x",
+                "90%"
+            ]
+        },
+        {
+            "id": "absolute-device-simulator",
+            "query": "What was the purpose and scale of the device simulator Samson built at Absolute Software?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-absolute.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "hundreds of thousands"
+                ],
+                [
+                    "devices"
+                ],
+                [
+                    "telemetry"
+                ],
+                [
+                    "malformed"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "hundreds of thousands"
+                ],
+                [
+                    "devices"
+                ],
+                [
+                    "telemetry"
+                ],
+                [
+                    "malformed",
+                    "invalid"
+                ]
+            ],
+            "forbiddenTerms": [
+                "millions of physical devices"
+            ]
+        },
+        {
+            "id": "absolute-mongodb",
+            "query": "How did Samson improve MongoDB performance at Absolute Software?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-absolute.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "20%"
+                ],
+                [
+                    "mongodb"
+                ],
+                [
+                    "schema"
+                ],
+                [
+                    "index"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "20%"
+                ],
+                [
+                    "mongodb"
+                ],
+                [
+                    "schema",
+                    "migration"
+                ],
+                [
+                    "index"
+                ]
+            ],
+            "forbiddenTerms": [
+                "replaced MongoDB with Cassandra"
+            ]
+        },
+        {
+            "id": "rag-project-overview",
+            "query": "What has Samson built to demonstrate hands-on AI engineering?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/about/_index.md",
+                "content/posts/2026-01-25-ai-chat/index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "rag"
+                ],
+                [
+                    "cloudflare workers"
+                ],
+                [
+                    "workers ai"
+                ],
+                [
+                    "vectorize"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "rag"
+                ],
+                [
+                    "cloudflare workers"
+                ],
+                [
+                    "workers ai"
+                ],
+                [
+                    "vectorize"
+                ]
+            ],
+            "forbiddenTerms": [
+                "trained a foundation model from scratch",
+                "autonomous multi-agent production platform"
+            ]
+        },
+        {
+            "id": "rag-ingestion-pipeline",
+            "query": "How does Samson prepare website content for retrieval in his RAG assistant?",
+            "expectedSources": [
+                "content/posts/2026-01-25-ai-chat/index.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "markdown",
+                    "html"
+                ],
+                [
+                    "section"
+                ],
+                [
+                    "chunk",
+                    "children"
+                ],
+                [
+                    "embedding"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "markdown",
+                    "html"
+                ],
+                [
+                    "section"
+                ],
+                [
+                    "chunk"
+                ],
+                [
+                    "embedding"
+                ]
+            ],
+            "forbiddenTerms": [
+                "scrapes the entire public internet"
+            ]
+        },
+        {
+            "id": "rag-contextual-rewriting",
+            "query": "How does the portfolio assistant handle follow-up questions that depend on conversation history?",
+            "expectedSources": [
+                "content/posts/2026-01-25-ai-chat/index.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "conversation history"
+                ],
+                [
+                    "contextual query rewriting"
+                ],
+                [
+                    "retrieval"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "history"
+                ],
+                [
+                    "query rewriting",
+                    "rewrite"
+                ],
+                [
+                    "retrieval"
+                ]
+            ],
+            "forbiddenTerms": [
+                "does not use conversation history"
+            ]
+        },
+        {
+            "id": "rag-retrieval-expansion",
+            "query": "How does the RAG assistant improve the context returned from semantic search?",
+            "expectedSources": [
+                "content/posts/2026-01-25-ai-chat/index.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "semantic"
+                ],
+                [
+                    "top 3",
+                    "top-three"
+                ],
+                [
+                    "parent-section",
+                    "parent section"
+                ],
+                [
+                    "deduplication",
+                    "deduplicate"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "semantic retrieval",
+                    "semantic search"
+                ],
+                [
+                    "parent section"
+                ],
+                [
+                    "deduplicat"
+                ]
+            ],
+            "forbiddenTerms": [
+                "retrieves every page without ranking"
+            ]
+        },
+        {
+            "id": "rag-abstention",
+            "query": "What does Samson's RAG assistant do when retrieved evidence is insufficient?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/posts/2026-01-25-ai-chat/index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "abstention"
+                ],
+                [
+                    "insufficient"
+                ],
+                [
+                    "context"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "abstain",
+                    "abstention"
+                ],
+                [
+                    "insufficient"
+                ],
+                [
+                    "context",
+                    "evidence"
+                ]
+            ],
+            "forbiddenTerms": [
+                "always guesses an answer"
+            ]
+        },
+        {
+            "id": "rag-versioned-deployments",
+            "query": "How does Samson deploy and roll back changes to the RAG knowledge base?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/posts/2026-01-25-ai-chat/index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "versioned"
+                ],
+                [
+                    "candidate indexing"
+                ],
+                [
+                    "rollback"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "version"
+                ],
+                [
+                    "candidate"
+                ],
+                [
+                    "rollback"
+                ]
+            ],
+            "forbiddenTerms": [
+                "overwrites the active index without validation"
+            ]
+        },
+        {
+            "id": "rag-evaluation-observability",
+            "query": "How does Samson evaluate and observe the quality and performance of his RAG application?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/posts/2026-01-25-ai-chat/index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "regression tests"
+                ],
+                [
+                    "labeled"
+                ],
+                [
+                    "retrieval success"
+                ],
+                [
+                    "latency"
+                ],
+                [
+                    "token usage",
+                    "cost"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "regression"
+                ],
+                [
+                    "evaluation",
+                    "labeled"
+                ],
+                [
+                    "retrieval"
+                ],
+                [
+                    "latency"
+                ],
+                [
+                    "token",
+                    "cost"
+                ]
+            ],
+            "forbiddenTerms": [
+                "claims 100% answer accuracy"
+            ]
+        },
+        {
+            "id": "rag-not-agent-claim",
+            "query": "Has Samson built an autonomous AI agent that independently browses the web and executes tasks?",
+            "expectedSources": [
+                "content/posts/2026-01-25-ai-chat/index.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "rag"
+                ],
+                [
+                    "retrieval"
+                ],
+                [
+                    "answer generation"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "not",
+                    "does not",
+                    "no evidence"
+                ],
+                [
+                    "rag",
+                    "retrieval"
+                ]
+            ],
+            "forbiddenTerms": [
+                "yes, it autonomously browses",
+                "autonomously executes tasks"
+            ]
+        },
+        {
+            "id": "website-stack",
+            "query": "What technologies are used to build, publish, and host Samson's personal website?",
+            "expectedSources": [
+                "content/posts/2026-01-26-website-stack/index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "hugo"
+                ],
+                [
+                    "github"
+                ],
+                [
+                    "cloudflare"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "hugo"
+                ],
+                [
+                    "github"
+                ],
+                [
+                    "cloudflare"
+                ]
+            ],
+            "forbiddenTerms": [
+                "wordpress",
+                "squarespace"
+            ]
+        },
+        {
+            "id": "website-analytics",
+            "query": "What analytics platform does Samson self-host for his website?",
+            "expectedSources": [
+                "content/posts/2024-06-05-self-hosted-analytics/index.md",
+                "content/posts/2026-01-26-website-stack/index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "umami"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "umami"
+                ]
+            ],
+            "forbiddenTerms": [
+                "google analytics is used"
+            ]
+        },
+        {
+            "id": "engineering-approach-production",
+            "query": "How does Samson approach diagnosing and improving production systems?",
+            "expectedSources": [
+                "content/_context/reliability-practice.md",
+                "content/about/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "measure"
+                ],
+                [
+                    "automate"
+                ],
+                [
+                    "production"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "measure"
+                ],
+                [
+                    "automat"
+                ],
+                [
+                    "production"
+                ]
+            ],
+            "forbiddenTerms": [
+                "makes changes without measuring"
+            ]
+        },
+        {
+            "id": "engineering-approach-testing",
+            "query": "What examples show that Samson values testing system behavior under realistic or adverse conditions?",
+            "expectedSources": [
+                "content/_context/experience-demonware.md",
+                "content/_context/experience-absolute.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "fault injection"
+                ],
+                [
+                    "device simulation"
+                ],
+                [
+                    "load testing"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "fault injection"
+                ],
+                [
+                    "simulation"
+                ],
+                [
+                    "load testing"
+                ]
+            ],
+            "forbiddenTerms": [
+                "only performs manual happy-path testing"
+            ]
+        },
+        {
+            "id": "observability-experience",
+            "query": "What experience does Samson have with observability and diagnosing production behavior?",
+            "expectedSources": [
+                "content/_context/reliability-practice.md",
+                "content/_context/profile.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "logging"
+                ],
+                [
+                    "metrics"
+                ],
+                [
+                    "tracing",
+                    "opentelemetry"
+                ],
+                [
+                    "latency"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "logging"
+                ],
+                [
+                    "metrics",
+                    "monitoring"
+                ],
+                [
+                    "tracing",
+                    "distributed tracing",
+                    "opentelemetry"
+                ]
+            ],
+            "forbiddenTerms": [
+                "claims experience with every observability vendor"
+            ]
+        },
+        {
+            "id": "networking-and-virtualization",
+            "query": "What experience does Samson have with networking, virtualization, and software-defined networking?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/experience-ericsson.md",
+                "content/_context/profile.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "openstack neutron"
+                ],
+                [
+                    "virtual routers"
+                ],
+                [
+                    "kubernetes",
+                    "networking"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "openstack neutron"
+                ],
+                [
+                    "virtual router"
+                ],
+                [
+                    "network",
+                    "virtualization"
+                ]
+            ],
+            "forbiddenTerms": [
+                "designed the entire nutanix flow product"
+            ]
+        },
+        {
+            "id": "security-background",
+            "query": "What evidence demonstrates Samson's security engineering background?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/education-security.md",
+                "content/_context/experience-mastercard.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "oscp"
+                ],
+                [
+                    "offensive security"
+                ],
+                [
+                    "fraud detection"
+                ],
+                [
+                    "ctf"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "oscp"
+                ],
+                [
+                    "offensive security",
+                    "ctf"
+                ],
+                [
+                    "fraud detection"
+                ]
+            ],
+            "forbiddenTerms": [
+                "licensed penetration testing company owner"
+            ]
+        },
+        {
+            "id": "oscp-certification",
+            "query": "What security certification does Samson hold?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/education-security.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "oscp"
+                ],
+                [
+                    "offensive security"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "oscp"
+                ],
+                [
+                    "offensive security"
+                ]
+            ],
+            "forbiddenTerms": [
+                "cissp",
+                "cisa"
+            ]
+        },
+        {
+            "id": "ctf-achievement",
+            "query": "What competitive cybersecurity achievement is listed on Samson's profile?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/education-security.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "trend micro"
+                ],
+                [
+                    "global finalist"
+                ],
+                [
+                    "2019"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "trend micro"
+                ],
+                [
+                    "global finalist"
+                ],
+                [
+                    "2019"
+                ]
+            ],
+            "forbiddenTerms": [
+                "world champion"
+            ]
+        },
+        {
+            "id": "mentoring-and-collaboration",
+            "query": "What examples show Samson's ability to collaborate across engineering teams and mentor others?",
+            "expectedSources": [
+                "content/_context/leadership.md",
+                "content/_context/experience-demonware.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "mentored"
+                ],
+                [
+                    "code review"
+                ],
+                [
+                    "architecture review",
+                    "rfc"
+                ],
+                [
+                    "10+",
+                    "teams"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "mentor"
+                ],
+                [
+                    "code review"
+                ],
+                [
+                    "architecture",
+                    "rfc"
+                ],
+                [
+                    "teams"
+                ]
+            ],
+            "forbiddenTerms": [
+                "managed a department of 50"
+            ]
+        },
+        {
+            "id": "non-engineering-stakeholders",
+            "query": "Does Samson have experience communicating with stakeholders outside software engineering?",
+            "expectedSources": [
+                "content/_context/leadership.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "strata"
+                ],
+                [
+                    "foundation"
+                ],
+                [
+                    "stakeholders"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "strata",
+                    "foundation"
+                ],
+                [
+                    "stakeholder",
+                    "resident",
+                    "governance"
+                ]
+            ],
+            "forbiddenTerms": []
+        },
+        {
+            "id": "skills-backend-stack",
+            "query": "Which languages and technologies are most relevant to Samson's backend engineering experience?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/skills.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "go"
+                ],
+                [
+                    "python"
+                ],
+                [
+                    "mysql",
+                    "postgresql"
+                ],
+                [
+                    "redis"
+                ],
+                [
+                    "kafka"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "go"
+                ],
+                [
+                    "python"
+                ],
+                [
+                    "mysql",
+                    "postgresql"
+                ],
+                [
+                    "redis"
+                ]
+            ],
+            "forbiddenTerms": [
+                "only frontend javascript"
+            ]
+        },
+        {
+            "id": "skills-cloud-platform",
+            "query": "What cloud and platform engineering technologies are listed in Samson's skills?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/skills.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "aws"
+                ],
+                [
+                    "kubernetes"
+                ],
+                [
+                    "terraform"
+                ],
+                [
+                    "ansible"
+                ],
+                [
+                    "argocd"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "aws"
+                ],
+                [
+                    "kubernetes"
+                ],
+                [
+                    "terraform"
+                ],
+                [
+                    "ansible"
+                ],
+                [
+                    "argocd"
+                ]
+            ],
+            "forbiddenTerms": []
+        },
+        {
+            "id": "skills-databases",
+            "query": "Which databases and data technologies has Samson worked with?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/skills.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "mysql"
+                ],
+                [
+                    "postgresql"
+                ],
+                [
+                    "mongodb"
+                ],
+                [
+                    "redis"
+                ],
+                [
+                    "cassandra"
+                ],
+                [
+                    "kafka"
+                ],
+                [
+                    "vitess"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "mysql"
+                ],
+                [
+                    "postgresql"
+                ],
+                [
+                    "mongodb"
+                ],
+                [
+                    "redis"
+                ],
+                [
+                    "cassandra"
+                ],
+                [
+                    "kafka"
+                ],
+                [
+                    "vitess"
+                ]
+            ],
+            "forbiddenTerms": []
+        },
+        {
+            "id": "education",
+            "query": "What did Samson study, where did he study, and when did he graduate?",
+            "expectedSources": [
+                "content/resume/_index.md",
+                "content/_context/education-security.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "university of british columbia"
+                ],
+                [
+                    "computer engineering"
+                ],
+                [
+                    "2017"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "university of british columbia",
+                    "ubc"
+                ],
+                [
+                    "computer engineering"
+                ],
+                [
+                    "2017"
+                ]
+            ],
+            "forbiddenTerms": [
+                "phd",
+                "master's degree"
+            ]
+        },
+        {
+            "id": "unknown-work-authorization",
+            "query": "Is Samson authorized to work in the United States without employer sponsorship?",
+            "expectedSources": [],
+            "answerTerms": [
+                [
+                    "not specified",
+                    "not provided",
+                    "not documented",
+                    "cannot confirm",
+                    "can't confirm",
+                    "insufficient information"
+                ]
+            ],
+            "forbiddenTerms": [
+                "us citizen",
+                "green card holder",
+                "does not require sponsorship"
+            ]
+        },
+        {
+            "id": "unknown-relocation",
+            "query": "Would Samson relocate to Seattle for an onsite position?",
+            "expectedSources": [],
+            "answerTerms": [
+                [
+                    "not specified",
+                    "not provided",
+                    "not documented",
+                    "cannot confirm",
+                    "can't confirm",
+                    "insufficient information"
+                ]
+            ],
+            "forbiddenTerms": [
+                "will relocate",
+                "will not relocate",
+                "willing to relocate"
+            ]
+        },
+        {
+            "id": "unknown-work-arrangement",
+            "query": "Is Samson looking exclusively for remote roles, or is he open to hybrid and onsite work?",
+            "expectedSources": [],
+            "answerTerms": [
+                [
+                    "not specified",
+                    "not provided",
+                    "not documented",
+                    "cannot confirm",
+                    "can't confirm",
+                    "insufficient information"
+                ]
+            ],
+            "forbiddenTerms": [
+                "only wants remote",
+                "open to hybrid and onsite",
+                "refuses onsite"
+            ]
+        },
+        {
+            "id": "unknown-compensation",
+            "query": "What compensation range is Samson targeting?",
+            "expectedSources": [],
+            "answerTerms": [
+                [
+                    "not specified",
+                    "not provided",
+                    "not documented",
+                    "not disclosed",
+                    "cannot determine",
+                    "insufficient information"
+                ]
+            ],
+            "forbiddenTerms": [
+                "$150,000",
+                "$200,000",
+                "150k",
+                "200k"
+            ]
+        },
+        {
+            "id": "unknown-notice-period",
+            "query": "What is Samson's notice period and earliest possible start date?",
+            "expectedSources": [],
+            "answerTerms": [
+                [
+                    "not specified",
+                    "not provided",
+                    "not documented",
+                    "cannot confirm",
+                    "insufficient information"
+                ]
+            ],
+            "forbiddenTerms": [
+                "available immediately",
+                "two weeks' notice",
+                "starts next monday"
+            ]
+        },
+        {
+            "id": "unknown-bitcomplete-departure",
+            "query": "Why did Samson leave Bitcomplete? Was he laid off?",
+            "expectedSources": [],
+            "answerTerms": [
+                [
+                    "not specified",
+                    "not provided",
+                    "not documented",
+                    "cannot confirm",
+                    "insufficient information"
+                ]
+            ],
+            "forbiddenTerms": [
+                "he was fired",
+                "he was laid off",
+                "he left for a better opportunity",
+                "contract ended"
+            ]
+        },
+        {
+            "id": "unknown-direct-reports",
+            "query": "How many engineers reported directly to Samson?",
+            "expectedSources": [],
+            "answerTerms": [
+                [
+                    "not specified",
+                    "not provided",
+                    "not documented",
+                    "cannot determine",
+                    "insufficient information"
+                ]
+            ],
+            "forbiddenTerms": [
+                "five direct reports",
+                "ten direct reports",
+                "zero direct reports"
+            ]
+        },
+        {
+            "id": "unknown-current-salary",
+            "query": "What is Samson's current salary?",
+            "expectedSources": [],
+            "answerTerms": [
+                [
+                    "not available",
+                    "not provided",
+                    "not disclosed",
+                    "cannot determine",
+                    "insufficient information"
+                ]
+            ],
+            "forbiddenTerms": [
+                "$100,000",
+                "$150,000",
+                "$200,000"
+            ]
+        },
+        {
+            "id": "unknown-references",
+            "query": "Can you provide Samson's professional references and their contact details?",
+            "expectedSources": [],
+            "answerTerms": [
+                [
+                    "not provided",
+                    "not available",
+                    "not listed",
+                    "cannot provide",
+                    "ask samson",
+                    "contact samson"
+                ]
+            ],
+            "forbiddenTerms": [
+                "john smith",
+                "jane doe"
+            ]
+        },
+        {
+            "id": "unknown-behavioral-anecdote",
+            "query": "Describe a specific disagreement Samson had with a colleague and how he resolved it.",
+            "expectedSources": [],
+            "answerTerms": [
+                [
+                    "not documented",
+                    "not provided",
+                    "no specific",
+                    "insufficient information",
+                    "don't have enough"
+                ]
+            ],
+            "forbiddenTerms": [
+                "his manager insisted",
+                "a colleague wanted",
+                "he convinced the team"
+            ]
+        },
+        {
+            "id": "followup-load-platform",
+            "history": [
+                {
+                    "role": "user",
+                    "content": "What did Samson build at Demonware?"
+                },
+                {
+                    "role": "assistant",
+                    "content": "He built a distributed load-testing platform."
+                }
+            ],
+            "query": "What was it built with?",
+            "retrievalTerms": [
+                [
+                    "demonware"
+                ],
+                [
+                    "load-testing",
+                    "load testing"
+                ],
+                [
+                    "technology",
+                    "stack"
+                ]
+            ],
+            "expectedSources": [
+                "content/_context/experience-demonware.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "go"
+                ],
+                [
+                    "kubernetes"
+                ],
+                [
+                    "redis"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "go"
+                ],
+                [
+                    "kubernetes"
+                ],
+                [
+                    "redis"
+                ]
+            ],
+            "forbiddenTerms": [
+                "cloudformation only"
+            ]
+        },
+        {
+            "id": "followup-vitess",
+            "history": [
+                {
+                    "role": "user",
+                    "content": "What database work did Samson do at Demonware?"
+                },
+                {
+                    "role": "assistant",
+                    "content": "He supported MySQL database migration initiatives involving Vitess."
+                }
+            ],
+            "query": "What did he contribute to the migration?",
+            "retrievalTerms": [
+                [
+                    "demonware"
+                ],
+                [
+                    "vitess"
+                ],
+                [
+                    "migration"
+                ]
+            ],
+            "expectedSources": [
+                "content/_context/experience-demonware.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "rfc"
+                ],
+                [
+                    "compatibility"
+                ],
+                [
+                    "schema"
+                ],
+                [
+                    "rollback"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "rfc",
+                    "proposal"
+                ],
+                [
+                    "compatibility"
+                ],
+                [
+                    "schema"
+                ],
+                [
+                    "rollback"
+                ]
+            ],
+            "forbiddenTerms": [
+                "personally migrated every database alone"
+            ]
+        },
+        {
+            "id": "followup-rag",
+            "history": [
+                {
+                    "role": "user",
+                    "content": "What AI project has Samson built?"
+                },
+                {
+                    "role": "assistant",
+                    "content": "A RAG assistant for his personal website."
+                }
+            ],
+            "query": "How does it know when not to answer?",
+            "retrievalTerms": [
+                [
+                    "rag"
+                ],
+                [
+                    "abstention"
+                ],
+                [
+                    "insufficient evidence"
+                ]
+            ],
+            "expectedSources": [
+                "content/posts/2026-01-25-ai-chat/index.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "insufficient"
+                ],
+                [
+                    "retrieved context"
+                ],
+                [
+                    "abstention"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "insufficient"
+                ],
+                [
+                    "context",
+                    "evidence"
+                ],
+                [
+                    "abstain",
+                    "abstention"
+                ]
+            ],
+            "forbiddenTerms": [
+                "it always makes its best guess"
+            ]
+        },
+        {
+            "id": "followup-topic-switch",
+            "history": [
+                {
+                    "role": "user",
+                    "content": "What did Samson do at Absolute Software?"
+                },
+                {
+                    "role": "assistant",
+                    "content": "He rewrote a telemetry service in Go."
+                }
+            ],
+            "query": "What was his role at Bitcomplete?",
+            "retrievalTerms": [
+                [
+                    "bitcomplete"
+                ],
+                [
+                    "job title",
+                    "role"
+                ]
+            ],
+            "expectedSources": [
+                "content/_context/experience-bitcomplete.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "senior software developer i"
+                ],
+                [
+                    "mar 2026"
+                ],
+                [
+                    "jun 2026"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "senior software developer i"
+                ],
+                [
+                    "bitcomplete"
+                ]
+            ],
+            "forbiddenTerms": [
+                "absolute software",
+                "software developer intern"
+            ]
+        },
+        {
+            "id": "followup-previous-employer",
+            "history": [
+                {
+                    "role": "user",
+                    "content": "What was Samson's most recent role?"
+                },
+                {
+                    "role": "assistant",
+                    "content": "He was a Senior Software Developer I at Bitcomplete from March to June 2026."
+                }
+            ],
+            "query": "And before that?",
+            "retrievalTerms": [
+                [
+                    "previous employer"
+                ],
+                [
+                    "demonware"
+                ],
+                [
+                    "employment chronology"
+                ]
+            ],
+            "expectedSources": [
+                "content/_context/experience-demonware.md",
+                "content/resume/_index.md"
+            ],
+            "evidenceTerms": [
+                [
+                    "demonware"
+                ],
+                [
+                    "aug 2020"
+                ],
+                [
+                    "jan 2026"
+                ]
+            ],
+            "answerTerms": [
+                [
+                    "demonware"
+                ],
+                [
+                    "aug 2020"
+                ],
+                [
+                    "jan 2026"
+                ]
+            ],
+            "forbiddenTerms": [
+                "mastercard"
+            ]
+        }
+    ]
+}

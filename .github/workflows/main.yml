@@ -1,42 +1,134 @@
-name: Build Pipeline
+name: Build and Deploy to Cloudflare Workers
 
 on:
   push:
-    branches:
-      - develop
+    branches: [develop]
+    paths-ignore:
+      - 'docs/**'
+      - 'README.md'
+      - 'AGENTS.md'
+      - 'tests/README.md'
+  pull_request:
+    branches: [develop]
+    paths-ignore:
+      - 'docs/**'
+      - 'README.md'
+      - 'AGENTS.md'
+      - 'tests/README.md'
+
+permissions:
+  contents: read
+
+# Production pushes queue behind each other; PR pushes replace the older run.
+concurrency:
+  group: production-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  HUGO_VERSION: 0.169.0
+  HUGO_CACHEDIR: /tmp/hugo_cache
 
 jobs:
-  build-deploy:
+  pipeline:
     runs-on: ubuntu-latest
+    # Production runs queue behind each other, so a hung job would block every later deploy.
+    timeout-minutes: 15
     steps:
-      - name: Checkout
-        uses: actions/checkout@v2
+      - uses: actions/checkout@v7
         with:
-          ref: develop
-          submodules: recursive
+          fetch-depth: 1
+          persist-credentials: false
 
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+      - name: Read pinned actionlint version
+        id: actionlint-version
+        run: echo "version=$(make -s print-ACTIONLINT_VERSION)" >> "${GITHUB_OUTPUT}"
+
+      # Three cache entries with different lifetimes, so a content-only change never re-uploads the
+      # large, slow-moving ones:
+      #   tools:        actionlint, Hugo and node_modules. Keyed by tool versions and the lockfile.
+      #   hugo-modules: Hugo's cache dir, mostly the Blowfish module (~365 MB). Keyed by go.mod/go.sum,
+      #                 so it is saved only when the theme version changes. Downloading it instead took
+      #                 14s in CI, and parallel jobs racing to download it timed out a test.
+      #   hugo-gen:     processed images and assets (resources/_gen). Small; keyed by the inputs that
+      #                 change the output and restored from the closest previous entry so unchanged
+      #                 images are never reprocessed.
+      - uses: actions/cache@v6
         with:
-          hugo-version: "latest"
-          extended: true
+          path: |
+            ${{ runner.temp }}/actionlint
+            ${{ runner.temp }}/hugo
+            node_modules
+          key: ${{ runner.os }}-tools-${{ env.HUGO_VERSION }}-${{ steps.actionlint-version.outputs.version }}-${{ hashFiles('package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-tools-${{ env.HUGO_VERSION }}-${{ steps.actionlint-version.outputs.version }}-
+      - uses: actions/cache@v6
+        with:
+          path: ${{ env.HUGO_CACHEDIR }}
+          key: ${{ runner.os }}-hugo-modules-${{ env.HUGO_VERSION }}-${{ hashFiles('go.mod', 'go.sum') }}
+      - uses: actions/cache@v6
+        with:
+          path: resources/_gen
+          key: ${{ runner.os }}-hugo-gen-${{ env.HUGO_VERSION }}-${{ hashFiles('config.toml', 'layouts/**', 'content/**', 'assets/**') }}
+          restore-keys: |
+            ${{ runner.os }}-hugo-gen-${{ env.HUGO_VERSION }}-
 
-      - name: Build
+      # Tools are checked on disk, not by cache-hit, so a partial restore still works.
+      - name: Install actionlint
+        run: make install-actionlint ACTIONLINT_BIN_DIR="${RUNNER_TEMP}/actionlint"
+      - name: Install Hugo if missing
         run: |
-          GIT_COMMIT_SHA=`git rev-parse --verify HEAD` GIT_COMMIT_SHA_SHORT=`git rev-parse --short HEAD` hugo --gc --minify --cleanDestinationDir
-          echo "samsongama.com" >> public/CNAME
+          if [ ! -x "${RUNNER_TEMP}/hugo/hugo" ]; then
+            mkdir -p "${RUNNER_TEMP}/hugo"
+            curl --fail --silent --show-error --location \
+              "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz" \
+              | tar -xz -C "${RUNNER_TEMP}/hugo"
+          fi
+          echo "${RUNNER_TEMP}/actionlint" >> "${GITHUB_PATH}"
+          echo "${RUNNER_TEMP}/hugo" >> "${GITHUB_PATH}"
 
-      - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v2
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      # npm ci wipes node_modules, so reinstall only when the lockfile differs from
+      # the one recorded in the restored node_modules.
+      - name: Install Node dependencies
+        run: make deps
+
+      # Fetch the Hugo modules once, before the parallel jobs, so they never race to download them.
+      - run: hugo mod graph > /dev/null
+
+      # The offline checks are independent, so they run together (public runners have 4 vCPUs);
+      # --output-sync keeps each target's log in one block.
+      - name: Lint, test and build
+        run: make -j4 --output-sync=target COVERAGE_REPORTERS=text-summary ci-check
+      # Needs the production build, so it runs after the parallel block.
+      - run: make csp-headers
+
+      # Deploy only on push to develop; PRs stop after validation.
+      # A new deployment (and the corpus refresh before it) is skipped when no file that can change the site
+      # differs from the commit the live Worker was built from; any doubt deploys.
+      - name: Detect deployable changes
+        id: changes
+        if: github.event_name == 'push'
         env:
-          PERSONAL_TOKEN: ${{ secrets.ACTIONS_DEPLOY_KEY }}
-          PUBLISH_BRANCH: gh-pages
-          PUBLISH_DIR: ./public
-
-      - name: Purge Cloudflare CDN Cache
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: make --no-print-directory deploy-needed >> "${GITHUB_OUTPUT}"
+      - name: Refresh corpus and deploy
+        id: deploy
+        if: github.event_name == 'push' && steps.changes.outputs.deploy == 'true'
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
-          curl -X DELETE "https://api.cloudflare.com/client/v4/zones/${{ secrets.CLOUDFLARE_ZONE }}/purge_cache" \
-          -H "X-Auth-Email: ${{ secrets.CLOUDFLARE_AUTH_EMAIL }}" \
-          -H "X-Auth-Key: ${{ secrets.CLOUDFLARE_AUTH_KEY }}" \
-          -H "Content-Type: application/json" \
-          --data '{"purge_everything":true}'
+          make ai-refresh
+          make deploy-built
+      # Only after a successful deploy: a failed deploy leaves the fresh corpus neither live nor previous, and
+      # deleting it would throw away the paid embedding for the next run to buy again.
+      - name: Prune old corpus vectors
+        if: github.event_name == 'push' && steps.changes.outputs.deploy == 'true' && steps.deploy.outcome == 'success'
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: make cleanup-vectors

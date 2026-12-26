@@ -1,0 +1,55 @@
+# AI-crawler policy for samsongama.com
+# Site content (posts, portfolio, resume, about, /knowledge/*.json, /.well-known/*) is intentionally open to AI agents and crawlers.
+# Internal RAG corpus (content/_context/) is not published, tagged headless, and excluded from sitemap/llms files.
+# For API/MCP discovery, see /.well-known/api-catalog and /llms.txt.
+
+User-agent: GPTBot
+Allow: /
+Allow: /.well-known/
+Allow: /llms.txt
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /.well-known/
+Allow: /llms.txt
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+User-agent: Claude-SearchBot
+Allow: /
+Allow: /.well-known/
+Allow: /llms.txt
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /.well-known/
+Allow: /llms.txt
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+User-agent: Google-Extended
+Allow: /
+Allow: /.well-known/
+Allow: /llms.txt
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+User-agent: CCBot
+Allow: /
+Allow: /.well-known/
+Allow: /llms.txt
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+User-agent: *
+Allow: /
+Allow: /.well-known/
+Allow: /llms.txt
+Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+Sitemap: https://samsongama.com/sitemap.xml

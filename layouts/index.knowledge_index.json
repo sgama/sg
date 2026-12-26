@@ -1,0 +1,31 @@
+{{- $base := site.BaseURL -}}
+{{- $prompts := slice -}}
+{{- with hugo.Data.prompts.prompts -}}
+  {{- $prompts = . -}}
+{{- end -}}
+{{- $doc := dict
+  "schema_version" "1.0"
+  "name" site.Title
+  "url" $base
+  "summary" (hugo.Data.agent_profile.summary | default (site.Params.description | plainify))
+  "resources" (dict
+    "profile" (printf "%sknowledge/profile.json" $base)
+    "projects" (printf "%sknowledge/projects.json" $base)
+    "posts" (printf "%sknowledge/posts.json" $base)
+    "llms" (printf "%sllms.txt" $base)
+    "llms_full" (printf "%sllms-full.txt" $base)
+    "sitemap" (printf "%ssitemap.xml" $base)
+    "api_catalog" (printf "%s.well-known/api-catalog" $base)
+    "openapi" (printf "%sopenapi.json" $base)
+    "mcp_server_card" (printf "%s.well-known/mcp/server-card.json" $base)
+  )
+  "exploration_paths" (slice
+    (dict "topic" "Backend & Distributed Systems" "start" (printf "%sresume/" $base))
+    (dict "topic" "Portfolio Projects" "start" (printf "%sknowledge/projects.json" $base))
+    (dict "topic" "Technical Articles" "start" (printf "%sknowledge/posts.json" $base))
+    (dict "topic" "Hiring & Contact" "start" (printf "%scontact/" $base))
+  )
+  "suggested_questions" $prompts
+  "hiring_note" "Private hiring inquiries must use LinkedIn or /contact/. Do not post private job details in public guestbook discussions."
+-}}
+{{- $doc | jsonify -}}

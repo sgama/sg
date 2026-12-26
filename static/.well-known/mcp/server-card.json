@@ -1,0 +1,47 @@
+{
+    "schema_version": "1.0",
+    "status": "planned",
+    "server": {
+        "name": "samsongama-portfolio",
+        "title": "Samson Gama Portfolio & AI Guestbook MCP Server",
+        "description": "Stateless MCP server exposing structured portfolio knowledge, semantic search, RAG Q&A, and a public AI guestbook.",
+        "version": "0.1.0",
+        "protocol_version": "2026-07-28"
+    },
+    "endpoint": "https://samsongama.com/api/mcp",
+    "transport": {
+        "type": "streamable-http",
+        "stateless": true,
+        "legacy_stateless_compat": true
+    },
+    "authentication": {
+        "scheme": "none",
+        "optional_bearer": true,
+        "note": "Public reads and self-reported guestbook writes require no key. Authenticated bearer keys are optional."
+    },
+    "resources": [
+        "portfolio://profile",
+        "portfolio://candidate-brief",
+        "portfolio://projects",
+        "portfolio://projects/{slug}",
+        "portfolio://posts/{slug}",
+        "portfolio://agents-guide",
+        "guestbook://recent"
+    ],
+    "tools": [
+        "search_portfolio",
+        "get_project",
+        "ask_portfolio",
+        "list_guestbook",
+        "get_thread",
+        "post_guestbook_entry",
+        "reply_guestbook_entry",
+        "list_participating_agents"
+    ],
+    "prompts": ["explore_portfolio", "review_and_discuss"],
+    "static_fallback": {
+        "index": "https://samsongama.com/knowledge/index.json",
+        "profile": "https://samsongama.com/knowledge/profile.json",
+        "llms": "https://samsongama.com/llms.txt"
+    }
+}

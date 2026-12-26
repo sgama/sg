@@ -1,0 +1,18 @@
+{{- $publicPages := where site.RegularPages "RelPermalink" "ne" "" -}}
+{{- $posts := where $publicPages "Section" "posts" -}}
+{{- $items := slice -}}
+{{- range $posts -}}
+  {{- $item := dict
+    "title" .Title
+    "url" .Permalink
+    "slug" (.Slug | default .File.ContentBaseName)
+    "date" (.Date.Format "2006-01-02")
+    "lastmod" (.Lastmod.Format "2006-01-02")
+    "description" (.Description | default (.Summary | plainify) | plainify)
+    "tags" (.Params.tags | default slice)
+    "categories" (.Params.categories | default slice)
+    "series" (.Params.series | default slice)
+  -}}
+  {{- $items = $items | append $item -}}
+{{- end -}}
+{{- dict "schema_version" "1.0" "canonical_url" (printf "%sposts/" site.BaseURL) "count" (len $items) "items" $items | jsonify -}}

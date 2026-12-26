@@ -1,21 +1,33 @@
 ---
-title: EV Trip Analyzer
-subtitle: _
-thumbnail: /portfolio/2014-06-01-ev-trip-analyzer/trip-analyzer-550x350.webp
+title: "Web App: EV Trip Analyzer"
+summary: "Browser-based analysis of Cycle Analyst and GPS trip logs, with synchronized route, speed, power, battery-use, and elevation plots."
+showPagination: true
+invertPagination: true
+weight: 100
+showDate: false
 date: 2014-06-01
+slug: "ev-trip-analyzer"
+tags: ["EV", "frontend"]
 ---
 
-The Trip Analyzer is a web application for analyzing analog and digital data recorded on electric bicycles for the purpose of scruntizing trip data which allows for further analysis. I developed this application during my Engineering Co-op work term at Grin Technologies (more commonly known as ebikes.ca) and was the lead software developer on this project since it has been in motion.
+![EV trip analyzer charts plotting route, speed and battery data](featured.webp)
 
-The Trip Analyzer parses and extrapolates data which is outputted by the Cycle Analyst during a users trip and allows the user to view their speed, power consumption, efficiency and elevation data plotted against various axis. There is even the option to upload a trip and share it via a short link created by the application. A screenshot of the trip analyzer should be on the right. A link to the trip analyzer will be placed here. (LINK TBA with UBC Trip)
+During my engineering co-op at **Grin Technologies** (ebikes.ca), I served as the lead developer for the **EV Trip Analyzer**, a web platform for scrutinizing electric bicycle performance data.
 
-The Trip Analyzer was written in HTML, CSS, PHP, Javascript and JQuery.
+## ⚡ Functionality
 
-The following APIs were used:
-Google Maps – for plotting bike route
-DyGraphs – for plotting various series
-LZ-String – for compression/decompression of uploaded/downloaded data
+The Trip Analyzer is designed for post-trip analysis of journeys logged by a **Cycle Analyst**. Since the device does not save trip logs itself, riders first capture its data stream on a computer with a communications cable or a hardware logger such as the **Cycle Analogger**. GPS data can be added for route and elevation analysis.
 
-There were many challenges in creating this application and if you would like to ask me a few questions, feel free to contact me via the contact page on my website.
+- **Synchronized plots and maps**: With GPS data, the route appears above the graph. Hovering over a point in the graph highlights its location and shows readings such as speed, power, battery voltage, and consumed amp-hours; GPS data also enables an elevation profile.
+- **Performance metrics**: Plots speed, power, efficiency (Wh/km), and regenerative-braking data against time or distance.
+- **Local analysis**: Trip files are processed in the browser and are not sent to the server during analysis. Graphs and statistics work offline; displaying a Google Maps route requires an internet connection.
+- **Sharing**: A separate save-and-share option uploads a trip and creates a link for sharing it with others.
 
-Try it out here: <a href="http://www.ebikes.ca/tools/trip-analyzer.html">http://www.ebikes.ca/tools/trip-analyzer.html</a>
+## 🧰 Technology Stack
+
+- **Core**: HTML5, CSS3, PHP, JavaScript (jQuery).
+- **Compression**: **LZ-String** for efficient client-side compression/decompression of large telemetry datasets.
+- **Visualization**: **DyGraphs** for high-performance time-series plotting.
+- **Mapping**: Google Maps JavaScript API.
+
+Try it out here: [Grin Trip Analyzer](https://ebikes.ca/resources/web-tools/trip-analyzer.html)

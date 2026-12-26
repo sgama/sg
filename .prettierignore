@@ -1,0 +1,9 @@
+node_modules/
+public/
+resources/
+reports/
+coverage/
+.wrangler/
+.npm/
+content/
+layouts/

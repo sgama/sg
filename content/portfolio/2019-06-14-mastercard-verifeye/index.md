@@ -1,19 +1,31 @@
 ---
-title: Mastercard Verifeye
-subtitle: _
+title: "Dynamic Biometrics (Verifeye)"
+summary: "Designed a payments-auth concept that combined facial verification and sentiment cues to strengthen identity checks without adding unnecessary friction."
+showPagination: true
+invertPagination: true
+weight: 100
+showDate: false
 date: 2019-06-14
-thumbnail: /portfolio/2019-06-14-mastercard-verifeye/verifeye-1.webp
-tags: ["."]
+slug: "mastercard-verifeye"
+tags: ["biometrics", "cybersecurity", "machine-learning"]
 ---
 
-Verifeye was a POC done during #innovationweek with the goal of coming up with new ideas to solve existing problems. It is not an official Mastercard project, but it came to fruition during the #innovationweek competition.
+![Verifeye facial-recognition multi-factor authentication concept wireframe](featured.webp)
 
-The purpose of Verifeye was simple, dynamic biometrics for authentication, verification and user engagement:
-- Verify a user based on their approximate age, gender, and other facial features in addition to the CVV code of their credit card
-- Use sentiment analysis to determine and record how the user feels about the purchase and the flow of the transaction
+**Verifeye** was a proof of concept I built during Mastercard's Innovation Week. The project rethought payment authentication for a high-stakes environment where false positives and customer friction both carry real cost.
+
+## 💡 The Concept
+
+I designed a passive authentication layer that could work in the background during a transaction.
+
+### 1. Identity Verification
+
+- **Facial Identity Checks**: Used computer vision to compare the user's estimated demographics against the cardholder record.
+- **Liveness Detection**: Explored liveness detection to distinguish a real person from a photograph (proof of concept).
+
+### 2. User Sentiment
+
+- **Friction Analysis**: Modeled facial expressions to detect customer frustration or confidence during checkout and tune the experience in real time.
 
 {{< figure src="/portfolio/2019-06-14-mastercard-verifeye/verifeye-2.webp" title="Initial Screen" >}}
-
-For the purposes of simple visualization, the following image will have all the debug information printed on screen for your benefit
-
-{{< figure src="/portfolio/2019-06-14-mastercard-verifeye/verifeye-0.webp" title="Debug Screen" >}}
+{{< figure src="/portfolio/2019-06-14-mastercard-verifeye/verifeye-0.webp" title="Debug View (Facial Landmarks)" >}}

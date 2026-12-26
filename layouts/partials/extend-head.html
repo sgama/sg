@@ -1,0 +1,9 @@
+{{/* Extended head partial to add custom scripts */}}
+{{/* Documentation: https://blowfish.page/docs/partials/#extend-head */}}
+
+{{ if not hugo.IsServer }}
+<link rel="preconnect" href="https://ping.samsongama.com" crossorigin>
+<link rel="dns-prefetch" href="https://ping.samsongama.com">
+<script defer src="https://ping.samsongama.com/script.js"
+    data-website-id="7b6c2554-f791-4546-8ea5-894496e4f9b6"></script>
+{{ end }}

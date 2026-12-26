@@ -1,17 +1,45 @@
 ---
-title: Machine Learning & NLP Capstone
-subtitle: _
-thumbnail: /portfolio/2017-01-01-ubc-capstone/tensorflow-550x350.webp
+title: "Capstone: Contextual Ad Targeting Engine"
+summary: "Built a contextual ad-targeting engine that inferred time, location, and sentiment from text and image content."
+showPagination: true
+invertPagination: true
+weight: 100
+showDate: false
 date: 2017-01-01
-tags: ["."]
+slug: "ubc-capstone"
+tags: ["machine-learning", "nlp", "tensorflow", "backend"]
 ---
 
-For my final year project at UBC, I built a SaaS service which will infer context from some textual or image input in order to better target advertisment parameters.
+![Interface of the contextual ad targeting machine-learning platform](featured.webp)
 
-The service will infer the time window, place, and sentiment from the input and then suggest advertisement parameters.
+For my UBC Engineering final year project, my team built a **Contextual Inference Engine**. This SaaS platform analyzed unstructured user content to extract metadata—time, location, and sentiment—and turned it into actionable ad-targeting signals.
 
-In order to do so, we leveraged multiple third parties such as Microsoft Azure, Amazon Rekognition, IBM Watson and more. Additionally, we built our own models and use libraries such as Google’s Tensorflow and Syntaxnet to further process the inputs.
+## 🏗️ Technical Architecture
 
-The project was deployed using Docker, TravisCI, and Kubernetes.
+We designed the system as a modern microservices application.
 
-Unfortunately, the demo is no longer available as we do not have any remainding Azure credits.
+### 1. Model Ensemble
+
+We did not rely on a single model. Instead, we orchestrated a pipeline of AI services and custom models:
+
+- **Third-Party APIs**: Integrated **Microsoft Azure Cognitive Services**, **Amazon Rekognition**, and **IBM Watson** for baseline analysis.
+- **Custom Models**: Built specialized models using **Google TensorFlow** and **SyntaxNet** to refine sentiment analysis and entity extraction.
+
+### 2. Cloud Native Deployment
+
+- **Containerization**: Dockerized all services to keep development and production behavior consistent.
+- **Orchestration**: Deployed the stack on a **Kubernetes** cluster to automate scaling and service discovery.
+- **CI/CD**: Configured **TravisCI** for automated testing and deployment pipelines.
+
+## 📈 Outcome
+
+We built a working prototype that could take a raw image or text snippet and output structured JSON targeting data, such as a beach-side sunset signal driving sunscreen or travel ads.
+
+**Tech Stack:**
+
+- **ML Frameworks**: TensorFlow, SyntaxNet
+- **Cloud Services**: Azure, AWS, IBM Cloud
+- **Infrastructure**: Docker, Kubernetes, TravisCI
+- **Languages**: Python
+
+> Note: The demo is offline as the Azure student credits have expired.

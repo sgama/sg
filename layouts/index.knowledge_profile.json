@@ -1,0 +1,3 @@
+{{- $profile := hugo.Data.agent_profile -}}
+{{- $doc := merge $profile (dict "canonical_url" site.BaseURL "generated_by" "hugo") -}}
+{{- $doc | jsonify -}}

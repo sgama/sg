@@ -1,15 +1,53 @@
 ---
-title: Absolute Software
-subtitle: _
+title: "High-Scale Backend: Absolute Data Pipeline"
+summary: "Re-engineered a Python telemetry-processing microservice in Go, increasing throughput roughly 10x and cutting CPU and memory use by 50%."
+showPagination: true
+invertPagination: true
+weight: 100
+showDate: false
 date: 2017-06-05
-thumbnail: /portfolio/2017-06-05-absolute/absolute-550x350.webp
-tags: ["."]
+slug: "absolute"
+tags: ["backend", "kubernetes", "cybersecurity","biometrics"]
 ---
 
-I was brought on as a backend developer to design and create components of a massive data processing pipeline. However, my skills and understanding of DevOps allowed me to take on more responsibilities and make better decisions for the data pipeline.
+![Pipeline dashboard for the Absolute data pipeline in Go](featured.webp)
 
-One of my greatest accomplishments at Absolute has been changing the inbound data pipeline to leverage Kubernetes amazing autoscaling and Golang impressive asynchronous capabilities to increase the throughput of the pipeline by 2000% while reducing memory consumption by 90%.
+At **Absolute Software**, I re-engineered a Python telemetry-processing microservice in Go.
 
-I have created various internal tools to loadtest and generate mock data for devices.
+## 🚨 The Problem
 
-Automated some tasks in Jenkins to avoid unnecessary grunt work and more.
+The Python telemetry-processing microservice needed more throughput and used too much CPU and memory.
+
+## ✅ The Solution
+
+I re-engineered the telemetry-processing microservice in Go, replacing sequential message processing with goroutines and channels.
+
+### 1. Golang & Concurrency
+
+- **Language Switch**: Rebuilt the ingestion workers in **Go (Golang)** to take advantage of lightweight goroutines and efficient concurrent network I/O.
+- **Async Processing**: Implemented a non-blocking, asynchronous processing model that handled thousands of concurrent connections without serial bottlenecks.
+
+### 2. Kubernetes Autoscaling
+
+- **Orchestration**: Deployed the new services on **Kubernetes**.
+- **Elasticity**: Configured Horizontal Pod Autoscalers (HPA) to spin up worker pods during traffic spikes and scale them down during quiet periods.
+
+## 📈 Results
+
+- **Performance**: Increased a critical microservice's throughput by roughly **10x** after moving from Python to Go.
+- **Efficiency**: Cut CPU and memory utilization by **50%** while preserving integration-test coverage.
+- **Reliability**: Hardened the pipeline against bursty telemetry and reduced the risk of operational outages.
+
+## ⚙️ DevOps Contributions
+
+Beyond the code, I tightened the developer workflow:
+
+- **Internal Tools**: Built CLI tools for load testing and synthetic telemetry generation.
+- **Automation**: Streamlined Jenkins pipelines to remove manual deployment steps and keep environments consistent.
+
+**Tech Stack:**
+
+- **Core**: Golang
+- **Infrastructure**: Kubernetes, Docker
+- **CI/CD**: Jenkins
+- **Domain**: High-Volume Data Processing

@@ -1,0 +1,16 @@
+{{- $publicPages := where site.RegularPages "RelPermalink" "ne" "" -}}
+{{- $projects := where $publicPages "Section" "portfolio" -}}
+{{- $items := slice -}}
+{{- range $projects -}}
+  {{- $item := dict
+    "title" .Title
+    "url" .Permalink
+    "slug" (.Slug | default .File.ContentBaseName)
+    "date" (.Date.Format "2006-01-02")
+    "lastmod" (.Lastmod.Format "2006-01-02")
+    "description" (.Description | default (.Summary | plainify) | plainify)
+    "tags" (.Params.tags | default slice)
+  -}}
+  {{- $items = $items | append $item -}}
+{{- end -}}
+{{- dict "schema_version" "1.0" "canonical_url" (printf "%sportfolio/" site.BaseURL) "count" (len $items) "items" $items | jsonify -}}

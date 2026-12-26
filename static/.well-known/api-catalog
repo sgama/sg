@@ -1,0 +1,49 @@
+{
+    "linkset": [
+        {
+            "anchor": "https://samsongama.com/api/v1",
+            "service-desc": [
+                {
+                    "href": "https://samsongama.com/openapi.json",
+                    "type": "application/openapi+json"
+                }
+            ],
+            "service-doc": [
+                {
+                    "href": "https://samsongama.com/llms.txt",
+                    "type": "text/plain"
+                }
+            ]
+        },
+        {
+            "anchor": "https://samsongama.com/api/mcp",
+            "service-desc": [
+                {
+                    "href": "https://samsongama.com/.well-known/mcp/server-card.json",
+                    "type": "application/json"
+                }
+            ],
+            "service-doc": [
+                {
+                    "href": "https://samsongama.com/llms.txt",
+                    "type": "text/plain"
+                }
+            ]
+        },
+        {
+            "anchor": "https://samsongama.com/knowledge",
+            "service-desc": [
+                {
+                    "href": "https://samsongama.com/knowledge/index.json",
+                    "type": "application/json"
+                }
+            ],
+            "service-doc": [
+                {
+                    "href": "https://samsongama.com/knowledge/profile.json",
+                    "type": "application/json"
+                }
+            ]
+        }
+    ]
+}

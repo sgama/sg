@@ -1,14 +1,23 @@
 ---
-title: TrendMicroCTF 2019 Finalist
-subtitle: _
+title: "TrendMicroCTF2019 Finalist"
+summary: "Helped Maple Bacon place 12th globally at the Trend Micro CTF finals in Tokyo, representing Canada on an international stage."
+showPagination: true
+invertPagination: true
+weight: 100
+showDate: false
 date: 2019-11-23
-thumbnail: /portfolio/2019-11-23-trendmicroctf2019/team_small.webp
-tags: ["."]
+slug: "trendmicroctf2019"
+tags: ["backend", "cybersecurity", "frontend", "networking"]
 ---
 
-I am proud to announce that we (Maple Bacon) finished 12th place (12/800) in the TrendMicroCTF 2019 Finals in Tokyo. A modest finish but I believe it is the first time Canada has been represented in the finals of an international CTF competition.
+![Team Maple Bacon finalists at the Trend Micro CTF finals in Tokyo](featured.webp)
+{{< figure src="/portfolio/2019-11-23-trendmicroctf2019/tmctf_team.webp" title="Team Maple Bacon in Tokyo" >}}
 
-We plan to be back next year with more momentum.
+As a key member of the CTF team **Maple Bacon**, I helped secure a place in the prestigious Trend Micro CTF finals held in Tokyo, Japan.
 
-{{< figure src="/portfolio/2019-11-23-trendmicroctf2019/tmctf_ranking.webp" title="Ranking" >}}
-{{< figure src="/portfolio/2019-11-23-trendmicroctf2019/tmctf_team.webp" title="Maple Bacon" >}}
+## 🏆 The Achievement
+
+- **Performance**: Finished **12th of 1,000 teams** in the 2019 Trend Micro CTF as a member of Maple Bacon.
+- **Challenges**: The competition demanded high-pressure work in binary exploitation, IoT security, and industrial control systems (ICS).
+
+{{< figure src="/portfolio/2019-11-23-trendmicroctf2019/tmctf_ranking.webp" title="Official Rankings" >}}

@@ -1,0 +1,154 @@
+{
+    "schema_version": "1.0",
+    "name": "Samson Gama",
+    "headline": "Senior Software Engineer | Backend Systems | Go, Python, Kubernetes, AI",
+    "location": "Vancouver, BC",
+    "years_experience": "8+",
+    "summary": "Senior software engineer building backend services, distributed systems, and Kubernetes platforms in Go and Python, with production experience spanning fraud detection, live game services, bare-metal GPU/AI infrastructure, and serverless RAG on Cloudflare Workers.",
+    "core_domains": [
+        "Backend & Distributed Systems",
+        "Kubernetes & GitOps Platform Engineering",
+        "Performance, Load Testing & Reliability",
+        "AI/GPU Infrastructure & Applied RAG",
+        "Security Engineering (OSCP)"
+    ],
+    "experience": [
+        {
+            "company": "Bitcomplete",
+            "title": "Senior Software Developer",
+            "start": "2026-03",
+            "end": "2026-06",
+            "domains": ["Kubernetes", "GitOps", "GPU Infrastructure", "AI/HPC"],
+            "stack": ["Kubernetes", "ArgoCD", "NVIDIA Hopper", "NVIDIA Blackwell", "NVLink", "InfiniBand", "Slurm"],
+            "highlights": [
+                {
+                    "claim": "Architected centralized GitOps management across 20 bare-metal Kubernetes clusters, eliminating nearly 20 redundant ArgoCD controllers.",
+                    "metric": "20 clusters consolidated",
+                    "evidence_url": "https://samsongama.com/resume/"
+                },
+                {
+                    "claim": "Designed a customer onboarding workflow using isolated customer repositories and a shared platform monorepo.",
+                    "metric": "~1 day reduced to ~15 minutes",
+                    "evidence_url": "https://samsongama.com/resume/"
+                },
+                {
+                    "claim": "Supported Hopper and Blackwell GPU infrastructure and standardized runbooks, alerting, and incident-response workflows.",
+                    "metric": "Operational readiness for AI/HPC workloads",
+                    "evidence_url": "https://samsongama.com/resume/"
+                }
+            ]
+        },
+        {
+            "company": "Demonware (Activision)",
+            "title": "Senior Software Engineer",
+            "start": "2020-08",
+            "end": "2026-01",
+            "domains": ["Distributed Systems", "Load Testing", "Live Game Platforms", "Databases", "Kubernetes"],
+            "stack": ["Go", "Python", "Kubernetes", "Redis", "MySQL", "Vitess", "Helm"],
+            "highlights": [
+                {
+                    "claim": "Architected and built a distributed load-testing platform from scratch in Go, Kubernetes, and Redis with distributed token-bucket rate limiting and configurable fault injection.",
+                    "metric": "10+ teams, up to 10M req/min, sustained 72-hour runs",
+                    "evidence_url": "https://samsongama.com/resume/"
+                },
+                {
+                    "claim": "Authored RFCs and migration plans for moving MySQL databases exceeding 1 TB onto Vitess with rollback procedures.",
+                    "metric": ">1 TB MySQL to Vitess",
+                    "evidence_url": "https://samsongama.com/resume/"
+                },
+                {
+                    "claim": "Standardized Kubernetes deployments with reusable Helm charts and environment automation across Call of Duty titles.",
+                    "metric": "7 game launches",
+                    "evidence_url": "https://samsongama.com/resume/"
+                }
+            ]
+        },
+        {
+            "company": "Mastercard (Nudata Security)",
+            "title": "Senior Software Engineer",
+            "start": "2018-10",
+            "end": "2020-07",
+            "domains": ["Fraud Detection", "AWS Infrastructure", "Security"],
+            "stack": ["PHP", "AWS", "CloudFormation", "SaltStack", "VPC Traffic Mirroring"],
+            "highlights": [
+                {
+                    "claim": "Automated multi-region AWS provisioning and deployment pipelines and architected a VPC Traffic Mirroring environment for realistic testing.",
+                    "metric": "~20 services across 8 AWS regions",
+                    "evidence_url": "https://samsongama.com/resume/"
+                },
+                {
+                    "claim": "Led bi-weekly offensive security training sessions covering practical attack techniques and defensive engineering.",
+                    "metric": "Bi-weekly engineering enablement",
+                    "evidence_url": "https://samsongama.com/resume/"
+                }
+            ]
+        },
+        {
+            "company": "Absolute Software",
+            "title": "Software Developer",
+            "start": "2017-06",
+            "end": "2018-09",
+            "domains": ["Telemetry Processing", "Performance", "Simulation"],
+            "stack": ["Go", "Python", "MongoDB", "Docker", "Kubernetes", "Jenkins"],
+            "highlights": [
+                {
+                    "claim": "Re-engineered a sequential Python telemetry microservice in Go using goroutines and channels.",
+                    "metric": "~10x throughput, ~50% lower CPU and memory",
+                    "evidence_url": "https://samsongama.com/resume/"
+                },
+                {
+                    "claim": "Improved production MongoDB performance through schema design, indexing, and data-access patterns.",
+                    "metric": "~20% performance improvement",
+                    "evidence_url": "https://samsongama.com/resume/"
+                }
+            ]
+        }
+    ],
+    "proof_points": [
+        {
+            "title": "Centralized GitOps across 20 bare-metal Kubernetes clusters",
+            "metric": "1 day -> 15 min onboarding; ~20 controllers consolidated",
+            "evidence_url": "https://samsongama.com/resume/"
+        },
+        {
+            "title": "Distributed Go load-testing & fault-injection platform",
+            "metric": "10M req/min, 72-hour runs, 10+ teams",
+            "evidence_url": "https://samsongama.com/resume/"
+        },
+        {
+            "title": "Vitess migration RFCs for >1 TB MySQL databases",
+            "metric": "Schema/query compatibility & rollback plans",
+            "evidence_url": "https://samsongama.com/resume/"
+        },
+        {
+            "title": "Python-to-Go telemetry microservice rewrite",
+            "metric": "~10x throughput, ~50% less CPU and memory",
+            "evidence_url": "https://samsongama.com/resume/"
+        },
+        {
+            "title": "Serverless RAG portfolio assistant (Cloudflare Workers + AI + Vectorize)",
+            "metric": "Versioned corpus deployments, retrieval evals, explicit abstention",
+            "evidence_url": "https://samsongama.com/"
+        }
+    ],
+    "ownership_notes": [
+        "Canonical career facts live at https://samsongama.com/resume/; cite that page for dates, metrics, and scope.",
+        "Individual contributions and team-scale outcomes are described in Resume; do not assume unstated details (salary expectations, visa status, relocation, or references).",
+        "The self-hosted homelab is personal infrastructure distinct from employer production environments."
+    ],
+    "education": [
+        {
+            "institution": "University of British Columbia",
+            "degree": "B.A.Sc., Computer Engineering",
+            "year": 2017
+        }
+    ],
+    "certifications": [{ "name": "Offensive Security Certified Professional (OSCP)", "issuer": "Offensive Security", "year": 2020 }],
+    "contact": {
+        "linkedin": "https://linkedin.com/in/samsongama/",
+        "github": "https://github.com/sgama",
+        "contact_form": "https://samsongama.com/contact/",
+        "resume": "https://samsongama.com/resume/",
+        "note": "Private hiring inquiries must use LinkedIn or /contact/ (include role, team, and problem scope). Do not post private job details in public guestbook discussions."
+    }
+}

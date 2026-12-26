@@ -1,32 +1,44 @@
 ---
-title: Elsie Roy iPad Project
-subtitle: _
-thumbnail: /portfolio/2012-01-01-er-ipad-project/er-ipad-project-550x350.webp
+title: "Elsie Roy iPad Project"
+summary: "Technical implementation and deployment support for Elsie Roy Elementary's early iPad initiative in Yaletown (2010-2013)."
+showPagination: true
+invertPagination: true
+weight: 100
+showDate: false
 date: 2012-01-01
+slug: "er-ipad-project"
+tags: ["infrastructure", "networking", "ios"]
 ---
 
-The Elsie Roy iPad project (2010 – 2013) was a great success in that it both taught us a lot about mobile device deployment as well as giving other schools more incentive to invest in mobile technology to use in the classroom.
+![iPads used by students in the Elsie Roy iPad Project classroom trial](featured.webp)
 
-What is personalized learning?
+I helped implement Elsie Roy Elementary's iPad project in Yaletown as a Grade 11 student, then provided technical consultation and deployment support through 2013.
 
-The focus of personalized learning is to provide each individual a pathway to explore areas of learning that are based on personal passions. It means providing a more personalized learning experience centred on each person’s engagement, self-direction and self-management. At Elsie Roy Elementary, it means we all have the responsibility to understand and work with our community to allow each to learn what they can, the best way they can, and at the pace that she decides.
+## 📱 Early iPad Adoption
 
-What is the larger effort?
+[Apple announced the iPad's U.S. availability for April 3, 2010](https://www.apple.com/newsroom/2010/03/05iPad-Available-in-US-on-April-3). By late November, Elsie Roy was using 30 iPads. The [Vancouver Sun's contemporary coverage](https://vancouversun.com/news/staff-blogs/ipads-ipods-and-smart-boards-make-learning-fun-at-one-vancouver-school) called it “a pioneer among Vancouver public schools.” It identifies principal Rosa Fazio and Param Chauhan as project initiators, and names Albert Hynek and me among the Grade 11 volunteers who helped with implementation. Teachers were still experimenting with learning apps; the article reports encouraging classroom observations, not a formal evaluation.
 
-At Elsie Roy Elementary we currently use:
+That report documents an initial 30-iPad deployment, but does not establish a 1:1 rollout or claim Elsie Roy was the first school to use iPads. A later [Vancouver School Board account](https://www.vsb.bc.ca/education-minister-george-abbott-meets-with-the-vancouver-board-of-education-and-tours-our-schools.21784) described students using iPads and iPod touch devices to support learning during a visit showcasing personalized learning.
 
-SmartBoard technology in each of our classrooms,
-iPod Touch devices for our Speech and Language support staff,
-Mobile Cart including 30 notebooks and,
-Portable WiFi connectivity
-It is important to realize that this current effort is not “for the iPad” but rather “because of the iPad”.
+## 🎯 Project Scope
 
-The iPad is really merely a tool within a greater technology environment built on the pillars of: synchronization, storage, support, and security. Our current infrastructure development means our school will:
+The goal was not just to hand out tablets, but to build a personalized learning environment where technology facilitated self-directed education.
 
-have full integration between teachers, students and our classrooms, school and community,
-dedicated cloud based workspaces for universal access and connectivity,
-knowledge libraries to provide “how-to” and troubleshooting support and,
-greater and continued education on technology and its responsible use.
-We are excited about this new direction at Elsie Roy Elementary and with it take its responsibility seriously as we continue to pioneer what we believe will continue to become more and more widely accepted practice. Your input, participation and support is greatly appreciated as we look forward to the future.
+### Infrastructure & Technology Stack
 
-We are embracing the use of technology.  Everybody is really enthusiastic and teaching their friends how to use the iPads.  Kids are using them for educational reasons, not games.  They have the right apps for teaching.  When we use iPads it makes it more interesting and it teaches us a funner way to learn.  We are all really excited about using them.  Ms. Rosa says our teachers like them too because everyone is so engaged while working independently and responsibly.  Overall, it leads us to more understanding because it’s a different way to learn. – Reflection by Nikolina
+To support this "Personalized Learning" framework, I assisted in deploying and configuring:
+
+- **Mobile Device Management (MDM)**: Establishing protocols for synchronizing 30+ notebooks and mobile carts.
+- **Network Architecture**: Upgrading and securing portable WiFi connectivity to handle high-density device usage in classrooms.
+- **Smart Classroom Integration**: Interfacing iPads with SmartBoard technology for interactive lessons.
+- **Accessibility Tools**: Configuring iPod Touch devices for Speech and Language support staff.
+
+## 📈 Outcomes
+
+The project shifted the school's approach from "teaching for the iPad" to "teaching *because* of the iPad." It created a seamless feedback loop where:
+
+1. **Cloud-based workspaces** allowed universal access to assignments.
+2. **Knowledge libraries** were digitized for instant troubleshooting.
+3. **Student Engagement** increased significantly, with students using devices for content creation rather than just consumption (games).
+
+> "Ms. Rosa says our teachers like them too because everyone is so engaged while working independently and responsibly." – *Student Reflection*
